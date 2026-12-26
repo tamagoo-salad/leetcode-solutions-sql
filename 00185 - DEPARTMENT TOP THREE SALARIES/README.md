@@ -1,4 +1,4 @@
-## 184. Department Highest Salary
+## 185. Top Three Salaries
 ---
 #####  Level: Medium
 
